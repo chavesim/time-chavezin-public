@@ -1,0 +1,10 @@
+.env
+.env.*
+*.key
+*.pem
+kaggle.json
+__pycache__/
+*.pyc
+state/
+logs/
+backup/
